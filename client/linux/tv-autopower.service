@@ -1,0 +1,13 @@
+[Unit]
+Description=TV auto power on/off with PC
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/tv-on.sh
+RemainAfterExit=yes
+ExecStop=/usr/local/bin/tv-off.sh
+
+[Install]
+WantedBy=multi-user.target
