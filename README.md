@@ -202,10 +202,14 @@ After reboot, verify with `ls /dev/cec0`.
 ## Tested On
 
 | Component | Details |
-|-----------|---------||
+|-----------|---------|
 | Server | Banana Pi M5 – Armbian 25.11 (Debian Bookworm) – Kernel 6.12 |
 | TV | Samsung (Anynet+ / CEC 1.4) |
 | Clients | Arch Linux, Windows 11 |
+
+## Credits
+
+Kind regards to **[Blitzrahmen](https://github.com/Blitzrahmen)** — contributor and friend who provided the original scripts and inspiration for this project.
 
 ## License
 
